@@ -12,7 +12,7 @@ Small, dependency-free Luau modules for server-side Roblox game systems. Early d
 
 ## Getting started
 
-Copy the desired source file into a ModuleScript in ServerScriptService. See [rate limiting](docs/rate-limiter.md) and [game systems](docs/game-systems.md) for integration guidance.
+Copy the desired source file into a ModuleScript in ServerScriptService. See [rate limiting](docs/rate-limiter.md), [cooldowns](docs/cooldown.md), and [game systems](docs/game-systems.md) for integration guidance.
 
 ## Testing
 
